@@ -1,0 +1,73 @@
+{
+  "site": {
+    "title": "School Rush",
+    "tagline": "Chegue a tempo para a prova!"
+  },
+  "about": {
+    "game_title": "Sobre o School Rush",
+    "game_text": "O School Rush é um jogo de plataforma 2D que mistura aventura, exploração e aprendizado em uma jornada cheia de desafios.\n\nA história acompanha um estudante que perde a hora no dia de uma prova e acaba perdendo o ônibus escolar. Determinado a chegar à escola a tempo, ele decide atravessar uma floresta por um caminho mais rápido. Porém, durante o percurso, encontra um misterioso portal que o transporta para diferentes lugares, onde terá que explorar cenários, superar obstáculos e coletar os Fragmentos do Conhecimento.\n\nO jogador pode escolher entre dois personagens, João e Emília, e embarcar nessa aventura enquanto percorre diferentes fases, interage com personagens e enfrenta desafios pelo caminho.\n\nDesenvolvido em Python com a biblioteca Pygame, o School Rush apresenta uma identidade visual em pixel art e busca proporcionar uma experiência divertida, combinando elementos clássicos dos jogos de plataforma com uma proposta educativa.\n\nMais do que chegar à escola, o desafio é adquirir conhecimento, superar cada obstáculo e conseguir chegar a tempo para realizar a prova!",
+    "characters_title": "Personagens",
+    "characters_text": "No School Rush, o jogador pode escolher entre dois personagens jogáveis: João e Emília. Ambos são estudantes de 15 anos e frequentam uma escola pública de Pernambuco.\n\nOs dois personagens compartilham a mesma história, objetivos e experiências durante o jogo. A única diferença entre eles está no nome e no gênero, permitindo que o jogador escolha com qual personagem deseja viver essa aventura.\n\nIndependentemente da escolha, João e Emília enfrentam os mesmos desafios, exploram os mesmos cenários e precisam coletar os Fragmentos do Conhecimento para conseguir chegar à escola a tempo de realizar a prova.",
+    "character_images": [
+      {
+        "src": "static:personagem.png",
+        "caption": "João e Emília"
+      }
+    ],
+    "joao_image": "static:joao.png",
+    "emilia_image": "static:emilia.png",
+    "joao_name": "João",
+    "emilia_name": "Emília",
+    "choice_title": "",
+    "choice_text": ""
+  },
+  "devs": {
+    "intro": "As pessoas que deram vida ao School Rush.",
+    "list": [
+      {
+        "name": "Myrllow Otávio",
+        "role": "Programação e Design (lLider)",
+        "bio": "Meu nome é Myrllow Otávio e fui o líder do grupo, responsável pelo desenvolvimento do jogo, atuando diretamente nas áreas de programação e design. Contribuí com a criação das funcionalidades, a identidade visual e a organização do projeto, buscando garantir um resultado criativo, funcional e bem desenvolvido.",
+        "photo": "media:f2c136bd7455112a.jpeg"
+      },
+      {
+        "name": "Anthony Gabriel",
+        "role": "Design e Programação",
+        "bio": "Meu nome é Anthony Gabriel e participei do desenvolvimento do jogo, contribuindo nas áreas de programação e design. Auxiliei na criação das funcionalidades e na elaboração da identidade visual, colaborando para o resultado final do projeto.",
+        "photo": "media:db77ee739f26ab16.jpeg"
+      },
+      {
+        "name": "Carlos Eduardo",
+        "role": "Design",
+        "bio": "Sou Carlos Eduardo e contribuí com a ideia inicial do jogo, participando da criação do conceito e do planejamento do projeto. Também atuei na área de design, ajudando a desenvolver a identidade visual e os elementos gráficos, buscando tornar o jogo mais atrativo e organizado.",
+        "photo": "media:9edcc8f1f54ee2ad.jpeg"
+      },
+      {
+        "name": "Keven Elyon",
+        "role": "Design e Planejamento",
+        "bio": "Sou Keven Elyon e participei do desenvolvimento do jogo, contribuindo com a criação do design e a organização do grupo. Auxiliei na elaboração dos elementos visuais, na estruturação das atividades e na organização das tarefas, colaborando para manter o projeto bem planejado e o trabalho em equipe.",
+        "photo": "media:960a952ac06f632e.jpeg"
+      },
+      {
+        "name": "João Victor S.",
+        "role": "Elaboração de Ideias e Programação",
+        "bio": "Sou João Victor S. e contribuí para o desenvolvimento do jogo por meio da elaboração de ideias e da criação do design. Participei do processo criativo, ajudando a desenvolver conceitos, sugestões e elementos visuais que contribuíram para a identidade e a qualidade do projeto.",
+        "photo": "media:9441abd189f83689.jpeg"
+      },
+      {
+        "name": "Mateus Vinicius",
+        "role": "Planejamento Estético e Organização ",
+        "bio": "Sou Mateus Vinicius e contribuí para o planejamento estético e a organização do projeto. Participei da definição da aparência visual do jogo, auxiliando na escolha de elementos gráficos e na estruturação das atividades do grupo, colaborando para manter o projeto organizado, harmonioso e bem desenvolvido.",
+        "photo": "media:1f2bfc8527253d4b.jpeg"
+      }
+    ]
+  },
+  "download": {
+    "headline": "Baixe o School Rush",
+    "description": "Pegue o jogo, descompacte e jogue. É de graça!",
+    "version": "1.0",
+    "requirements": "Windows 10 ou superior\nNão precisa instalar Python: tudo já vem junto.",
+    "notes": "Primeira versão do jogo.",
+    "files": []
+  }
+}

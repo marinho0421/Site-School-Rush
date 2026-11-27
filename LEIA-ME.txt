@@ -1,0 +1,29 @@
+SCHOOL RUSH - SITE DE DOWNLOAD
+==============================
+
+COMO COLOCAR NO AR (só precisa do Python 3.8+, nada para instalar)
+  Windows: dê dois cliques em  iniciar.bat
+  Linux/Mac: ./iniciar.sh   (ou: python3 app.py)
+
+  Site:   http://localhost:8000
+  Painel: http://localhost:8000/admin
+  No PRIMEIRO acesso ao /admin você cria a sua senha.
+
+NO PAINEL VOCÊ PODE
+  - Enviar/trocar/excluir o arquivo do jogo (aba Download) e editar versão e requisitos
+  - Editar os textos de "Sobre o jogo" e "Personagens" e as imagens dos personagens
+  - Adicionar desenvolvedores (nome, função, bio e foto)
+  - Trocar o nome do jogo, a frase de destaque e a senha
+
+PARA OUTRAS PESSOAS ACESSAREM
+  Hospede em qualquer servidor/VPS/PC que rode Python (Render, Railway, PythonAnywhere,
+  VPS etc.) e use "python3 app.py". Variáveis opcionais:
+    PORT=80                porta do site (padrão 8000)
+    ADMIN_PASSWORD=xxxx    define a senha por variável (em vez do primeiro acesso)
+  Em hospedagens com disco temporário, use um disco persistente para as pastas
+  data/ e uploads/ (nelas ficam textos, senha e o arquivo do jogo).
+  Recomenda-se HTTPS (via Cloudflare, Nginx, Caddy ou o próprio provedor).
+
+ARQUIVOS
+  app.py        servidor do site     static/   visual (CSS/JS/imagem)
+  data/         textos e senha       uploads/  jogo e imagens enviadas
