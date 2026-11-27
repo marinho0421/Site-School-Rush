@@ -68,6 +68,14 @@
     "version": "1.0",
     "requirements": "Windows 10 ou superior\nNão precisa instalar Python: tudo já vem junto.",
     "notes": "Primeira versão do jogo.",
-    "files": []
+    "files": [
+      {
+        "id": "5de6314edb589cc6d80f2b80",
+        "name": "School_rush.zip",
+        "label": "School_rush.zip",
+        "size": 160599,
+        "date": "2026-11-27 12:15"
+      }
+    ]
   }
 }
